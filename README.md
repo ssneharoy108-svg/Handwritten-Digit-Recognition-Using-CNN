@@ -48,5 +48,9 @@ The system successfully recognised the handwritten number `12345` from the uploa
 ## Conclusion
 This project demonstrates how CNNs and image processing techniques can be used to recognise handwritten digits. It provides practical experience in deep learning, image preprocessing and classification.
 
+## Final Prediction Output
+
+![CNN Final Prediction](Final_Prediction.png)
+
 ## Author
 Sneha Roy
